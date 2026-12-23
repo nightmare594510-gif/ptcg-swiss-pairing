@@ -1,0 +1,16 @@
+{
+ "name": "PTCG 瑞士輪配對系統",
+ "short_name": "瑞士輪配對",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#e3350d",
+ "icons": [
+  {
+   "src": "icons/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
