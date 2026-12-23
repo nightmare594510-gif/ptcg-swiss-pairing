@@ -741,7 +741,7 @@ function exportExcel(filename, sheets) {
       return "<tr>" + r.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>";
     }).join("") + "</table>";
   }).join("<br/>");
-  var html = "<html xmlns:x=\"urn:schemas-microsoft-com:office:excel\"><head><meta charset=\"utf-8\"/></head><body>" + body + "<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}</script></body></html>";
+  var html = "<html xmlns:x=\"urn:schemas-microsoft-com:office:excel\"><head><meta charset=\"utf-8\"/></head><body>" + body + "</body></html>";
   downloadBlob(new Blob(["﻿" + html], { type: "application/vnd.ms-excel;charset=utf-8" }), filename);
 }
 function exportBackup() {
@@ -1839,5 +1839,5 @@ document.addEventListener("fullscreenchange", function () {
 });
 render();
 </script>
-</body>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}</script></body>
 </html>
